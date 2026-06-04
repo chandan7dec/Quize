@@ -109,3 +109,62 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+/* Mobile Optimization */
+@media (max-width: 768px) {
+  #root {
+    border-inline: none;
+    min-height: 100vh;
+  }
+
+  body {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -webkit-font-feature-settings: "kern" 1;
+  }
+
+  input, 
+  textarea, 
+  button {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    font-size: 16px; /* Prevent zoom on iOS */
+    border-radius: 8px;
+  }
+
+  input, 
+  textarea {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+  }
+
+  button {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 12px 20px;
+    touch-action: manipulation;
+  }
+}
+
+@media (max-width: 480px) {
+  #root {
+    border-inline: none;
+  }
+
+  :root {
+    font-size: 16px;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  input,
+  textarea,
+  button {
+    font-size: 16px;
+  }
+}

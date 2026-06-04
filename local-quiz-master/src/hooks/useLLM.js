@@ -1,6 +1,7 @@
 import { useState } from 'react';
 
-const LLM_URL = "http://192.168.29.60:11434/v1/chat/completions";
+//const LLM_URL = "http://192.168.29.60:11434/v1/chat/completions";
+const LLM_URL = "/v1/chat/completions";
 
 export function useLLMFlashcards() {
   const [loading, setLoading] = useState(false);

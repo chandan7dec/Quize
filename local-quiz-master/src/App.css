@@ -46,3 +46,24 @@
   transform: rotateY(180deg);
   border: 2px solid #3b82f6;
 }
+
+/* Mobile Responsive Styles */
+@media (max-width: 640px) {
+  .flashcard-container {
+    width: 100%;
+    max-width: 280px;
+    height: 200px;
+  }
+
+  .flashcard-front, .flashcard-back {
+    padding: 16px;
+  }
+
+  .flashcard-front p, .flashcard-back p {
+    font-size: 14px !important;
+  }
+
+  .flashcard-front small, .flashcard-back small {
+    font-size: 11px !important;
+  }
+}

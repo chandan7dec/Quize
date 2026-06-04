@@ -79,9 +79,24 @@ function App() {
   };
 
   return (
-    <div style={{ maxWidth: '600px', margin: '40px auto', padding: '0 20px', fontFamily: 'sans-serif' }}>
-      <h1 style={{ textAlign: 'center', color: '#1e3a8a' }}>🤖 Local Flashcard AI</h1>
-      <p style={{ textAlign: 'center', color: '#64748b' }}>Connected to llama.cpp @ 192.168.29.60</p>
+    <div style={{ 
+      maxWidth: '600px', 
+      margin: '40px auto', 
+      padding: '0 20px', 
+      fontFamily: 'sans-serif'
+    }}>
+      <h1 style={{ 
+        textAlign: 'center', 
+        color: '#1e3a8a',
+        fontSize: 'clamp(24px, 8vw, 32px)',
+        margin: '20px 0 10px 0'
+      }}>🤖 Local Flashcard AI</h1>
+      <p style={{ 
+        textAlign: 'center', 
+        color: '#64748b',
+        fontSize: 'clamp(12px, 4vw, 14px)',
+        margin: '0 0 30px 0'
+      }}>Connected to llama.cpp @ 192.168.29.60</p>
 
       {/* Quiz Form Section */}
       <QuizForm 
@@ -93,7 +108,15 @@ function App() {
 
       {/* Quiz Content Section */}
       {cards.length > 0 && !quizComplete && (
-        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '20px', marginTop: '40px' }}>
+        <div style={{ 
+          display: 'flex', 
+          flexDirection: 'column', 
+          alignItems: 'center', 
+          gap: 'clamp(12px, 4vw, 20px)', 
+          marginTop: 'clamp(20px, 5vw, 40px)',
+          padding: '0 10px',
+          boxSizing: 'border-box'
+        }}>
           <QuizHeader currentIndex={currentIndex} totalCards={cards.length} />
           
           <FlashcardDisplay 
